@@ -1,0 +1,3 @@
+# Verkefni 1
+## Efnisyfirlit
+Í þessu verkefni er fylgt eftir verkefni 1 sem er hægt að finna [hér](https://learn.unity.com/project/unit-1-driving-simulation).
