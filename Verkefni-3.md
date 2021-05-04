@@ -3,4 +3,4 @@
 
 ---
 
-[Buildið er hér](https://github.com/rbwldrf/F21V-BUILDS/tree/main/V03) | mun bæta webgl build bráðum
+Windows: [Download](https://github.com/rbwldrf/F21V-BUILDS/tree/main/V03) | WebGL: [Play](https://github.com/rbwldrf/F21V-BUILDS/tree/main/V03)
